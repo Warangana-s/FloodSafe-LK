@@ -312,3 +312,28 @@ Base URL: `http://localhost:5203/api/safecentres`
 - `Name`, `District`, `Address`, and `ContactNumber` are required.
 - Contact numbers are validated against standard phone formats.
 
+---
+
+## Individual Contribution
+
+**Developer:** Warangana Sathmini  
+**Student Registration Number:** IT24102615  
+**University:** Sri Lanka Institute of Information Technology (SLIIT)  
+**GitHub:** [Warangana-s](https://github.com/Warangana-s)
+
+### My Contribution – Emergency Resource Management Module
+
+I was responsible for developing the Emergency Resource Management module of FloodSafe-LK, a web-based flood incident management platform designed to support disaster response and emergency coordination in Sri Lanka.
+
+My contribution focused on implementing the Emergency Resource Management functionality within the application, as part of the overall flood management system.
+
+**Module:** Emergency Resource Management
+
+**Key Responsibility:**
+- Development and integration of the Emergency Resource Management module into the FloodSafe-LK application.
+
+### Project Information
+
+FloodSafe-LK was developed as a collaborative university project. This repository is a personal portfolio copy maintained separately to showcase my individual contribution while preserving the original project's commit history.
+
+**Project Repository:** [FloodSafe-LK](https://github.com/IT24103356/FloodSafe-LK)
